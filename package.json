@@ -1,0 +1,14 @@
+{
+  "name": "aichatbotdemo",
+  "version": "1.0.0",
+  "description": "Ai Chatbot Demo for Upwork (Mock Webpage with functional chatbot popup)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-functions": "^4.9.0"
+  }
+}
